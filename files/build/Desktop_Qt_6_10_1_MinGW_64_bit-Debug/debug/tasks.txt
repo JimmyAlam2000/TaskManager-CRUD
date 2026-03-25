@@ -1,4 +1,0 @@
-# TaskManager Pro – Data File
-# Format: id|title|description|priority|status|dueDate
-# DO NOT EDIT MANUALLY
-1|ABCD|abcd tyson|Low|Pending|2026-03-25
