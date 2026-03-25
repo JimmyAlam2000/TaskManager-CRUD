@@ -180,3 +180,10 @@ onLoadFromFile()
 2|Write report|Monthly progress report for team|Medium|In Progress|2026-03-28
 3|Call dentist|Book annual checkup|Low|Done|2026-03-25
 ```
+## Download & Run
+No Qt installation needed!
+
+1. Go to [Releases](../../releases)
+2. Download `TaskManager-v1.0.zip`
+3. Extract the zip
+4. Double-click `TaskManager.exe`
